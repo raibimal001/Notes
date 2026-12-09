@@ -1,0 +1,15 @@
+# Obsidian per-device state (config json stays tracked)
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Course material (large PDFs/pptx, re-downloadable)
+resources/
