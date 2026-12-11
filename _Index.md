@@ -11,14 +11,15 @@ tags:
 
 ## 📅 Lesson log
 
-| Day | Date       | Topics                                                                             | Note                           |
-| --- | ---------- | ---------------------------------------------------------------------------------- | ------------------------------ |
-| 1   | 2026-11-29 | Course overview — how data analysis, data engineering and data science relate      | [[Day 1 and 2 Notes !!#Day 1]] |
-| 2   | 2026-11-29 | Toolchain setup — Docker, VS Code, Git, DBeaver, Python                            | [[Day 1 and 2 Notes !!#Day 2]] |
-| 3   | 2026-12-01 | Data & data sources · ETL vs ELT · data pipelines & orchestration                  | [[Day 3 Notes !!]]             |
-| 4   | 2026-12-03 | Computer architecture · compiler vs interpreter · Python · SQL & PostgreSQL · ACID | [[Day 4 Notes !!]]             |
-| 5   | 2026-12-07 | Python, Jupyter Notebook, Data Types and variables                                 | [[Day 5 Week 2 Day 1]]               |
-|     |            |                                                                                    |                                |
+| Day | Date       | Topics                                                                                            | Note                           | Code NoteBooks                   |
+| --- | ---------- | ------------------------------------------------------------------------------------------------- | ------------------------------ | -------------------------------- |
+| 1   | 2026-11-29 | Course overview — how data analysis, data engineering and data science relate                     | [[Day 1 and 2 Notes !!#Day 1]] |                                  |
+| 2   | 2026-11-29 | Toolchain setup — Docker, VS Code, Git, DBeaver, Python                                           | [[Day 1 and 2 Notes !!#Day 2]] |                                  |
+| 3   | 2026-12-01 | Data & data sources · ETL vs ELT · data pipelines & orchestration                                 | [[Day 3 Notes !!]]             |                                  |
+| 4   | 2026-12-03 | Computer architecture · compiler vs interpreter · Python · SQL & PostgreSQL · ACID                | [[Day 4 Notes !!]]             |                                  |
+| 5   | 2026-12-07 | Python, Jupyter Notebook, Data Types and variables, lists, operators, logics, control flow, loops | [[Day 5 Week 2 Day 1]]         | [[Day 1.ipynb]], [[Day2.ipynb]]  |
+| 6   | 2026-12-08 | Dictionary, Python Scope, Functions, args, kwargs,                                                | class notes                    | [[scope_args_dict_lambda.ipynb]] |
+| 7   |            |                                                                                                   |                                |                                  |
 
 ## 🧠 Concept index
 

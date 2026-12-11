@@ -1,13 +1,15 @@
 ---
 Tutor: Netra Prasad Neupane
 Date: 2026-12-07
-Topics: Data & variable type, Lists, Tuples, methods, string
+Topics: Python Operators, Control Flow, Loops, Lists, Tuples, Sets, Methods
 tags:
   - "#text-format"
   - "#print-settings"
   - "#methods"
   - "#slicing-indexing"
   - "#type-conversion"
+  - "#operators"
+Links:
 ---
 ![[format_string.png|663]]
 # print()
@@ -90,4 +92,9 @@ print(not(x<5)) -> True becase x > 5 which is true
 ![[surprise.png]]
 
 # Operator Summary
-![[summ.png]]
+
+
+
+# Resources links
+- [[1. Python Foundations — Data  AI Foundation.pdf]]
+

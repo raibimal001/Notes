@@ -1,9 +1,13 @@
 ---
 Tutor: Milan Poudel
 Date: 2026-11-29
+Topics: Orientation, Study guide, Tools and Guides
 tags:
   - "#DLytica-class-notes"
   - "#Learning"
+  - "#Python"
+  - "#VScode"
+  - "#postgres"
 ---
 # Day 2
 	Day 2 was about tools, its installation, use and guide to use.  

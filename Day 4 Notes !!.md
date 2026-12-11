@@ -1,7 +1,7 @@
 ---
 Tutor: Milan Poudel
 Date: 2026-12-03
-Topics: Computer Architecture, Python, Compiler, Interpreter, Processes, Postgres, SQL
+Topics: Computer Architecture, Python, Compiler vs Interpreter, Processes, Postgres, SQL
 tags:
   - DLytica-class-notes
   - "#Learning"
@@ -26,7 +26,7 @@ tags:
 
 
 # Python
-	Python is a general purpose programming language. It is used extensively in various tasks from data analysis, data engineering, machine learning, game developments, software developments and so on. It has a huge community support and supports various purposes. It has various modules, packages and resources for different tasks. Due to its high usage and popularity it is the most common utilised program for data tasks.
+	Python is a general purpose, high-level programming language. It is used extensively in various tasks from data analysis, data engineering, machine learning, game developments, software developments and so on. It has a huge community support and supports various purposes. It has various modules, packages and resources for different tasks. Due to its high usage and popularity it is the most common utilised program for data tasks.
 
 # Database, SQL, PostgreSQL
 	Database is where data lives. For example the databases of every companies. Databases have different advantages(ACID). Database have different types. We learned about relational databases, the database in tabular form, where the information is structured in the form of rows and columns. The data is stored in the databases in tables. Eventhough, python can be used to clean, extract and explore the datas, it has certain limitations. Which is why we have the SQL(Structured Query Language). This programming language is used to query databases.
